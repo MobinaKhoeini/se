@@ -4,20 +4,33 @@ skinparam shadowing false
 skinparam backgroundColor white
 actor "کاربر" as U
 participant "مرورگر" as W
+participant "مسیر Flask" as R
 participant ShoppingService as S
 database SQLite as DB
+U -> W : باز کردن فهرست خرید
+W -> R : درخواست مشاهده
+R -> S : list(userIdFromSession)
+S -> DB : دریافت اقلام کاربر
+DB --> S : فهرست
+S --> R : فهرست خرید
+R --> W : نمایش فهرست
 U -> W : افزودن قلم
-W -> S : add
-S -> DB : ذخیره
-S --> W : پیام موفقیت
-U -> W : حذف یا خریداری‌شده
-W -> S : delete / markPurchased
-S -> DB : بررسی مالکیت
+W -> R : درخواست افزودن
+R -> S : add(userIdFromSession, data)
+S -> DB : ذخیره قلم با userId
+S --> R : نتیجه
+R --> W : پیام موفقیت
+U -> W : حذف یا علامت‌گذاری خرید
+W -> R : درخواست تغییر با itemId
+R -> S : دریافت userIdFromSession
+S -> DB : بررسی مالکیت قلم
 DB --> S : نتیجه
 alt مالک است
  S -> DB : اعمال تغییر
- S --> W : فهرست جدید
+ S --> R : نتیجه
+ R --> W : فهرست جدید
 else مالک نیست
- S --> W : خطای 404
+ S --> R : خطای 404
+ R --> W : پیام خطا
 end
 @enduml
