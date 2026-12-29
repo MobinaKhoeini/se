@@ -1,0 +1,17 @@
+@startuml SD-05
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+actor "کاربر" as U
+participant "مرورگر" as W
+participant InventoryService as I
+database SQLite as DB
+U -> W : باز کردن صفحهٔ اصلی
+W -> I : summary
+I -> DB : دریافت موجودی
+DB --> I : اقلام
+loop برای هر ماده
+ I -> I : محاسبهٔ وضعیت انقضا
+end
+I --> W : تعداد کل، نزدیک به انقضا، منقضی‌شده
+@enduml

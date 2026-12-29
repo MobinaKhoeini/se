@@ -1,0 +1,41 @@
+@startuml CD-02
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+class AuthService {
++register(name, username, password): User
++login(username, password): User
++logout()
+}
+class InventoryService {
++list(userId, filter, sort): List
++add(userId, data): InventoryItem
++update(userId, itemId, data): InventoryItem
++delete(userId, itemId)
++summary(userId, today): Summary
+}
+class ShoppingService {
++list(userId): List
++add(userId, data): ShoppingItem
++delete(userId, itemId)
++markPurchased(userId, itemId)
+}
+class RecipeService {
++suggest(userId, today): List<Suggestion>
+}
+class Suggestion {
++recipe: Recipe
++available: List<string>
++missing: List<string>
+}
+class Database {
++query(sql, params): List
++execute(sql, params)
+}
+AuthService ..> Database
+InventoryService ..> Database
+ShoppingService ..> Database
+RecipeService ..> Database
+RecipeService ..> InventoryService
+RecipeService ..> Suggestion : creates
+@enduml

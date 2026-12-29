@@ -1,0 +1,21 @@
+@startuml PK-01
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+package "app" {
+package "templates / static" as T {
+}
+package "routes" as R {
+}
+package "services" as S {
+}
+package "models" as M {
+}
+package "db" as B {
+}
+}
+R ..> T
+R ..> S
+S ..> M
+S ..> B
+@enduml

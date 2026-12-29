@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="431px" preserveAspectRatio="none" style="width:244px;height:431px;" version="1.1" viewBox="0 0 244 431" width="244px" zoomAndPan="magnify"><defs/><g><!--MD5=[d76fe023596dd06190ffb06cccb38017]
+cluster دستگاه کاربر--><polygon fill="#FFFFFF" points="34,34,44,24,210,24,210,109,200,119,34,119,34,34" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="200" x2="209" y1="34" y2="25"/><line style="stroke: #000000; stroke-width: 1.5;" x1="34" x2="200" y1="34" y2="34"/><line style="stroke: #000000; stroke-width: 1.5;" x1="200" x2="200" y1="34" y2="119"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="88" x="74" y="49.9951">دستگاه کاربر</text><!--MD5=[a284b60b15225da5f9a0143e0237e848]
+cluster رایانهٔ توسعه‌دهنده--><polygon fill="#FFFFFF" points="22,178,32,168,222,168,222,409,212,419,22,419,22,178" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="212" x2="221" y1="178" y2="169"/><line style="stroke: #000000; stroke-width: 1.5;" x1="22" x2="212" y1="178" y2="178"/><line style="stroke: #000000; stroke-width: 1.5;" x1="212" x2="212" y1="178" y2="419"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="124" x="56" y="193.9951">رایانهٔ توسعه‌دهنده</text><!--MD5=[d4854912b7e46cb60cbc8593abcbe5fc]
+cluster Python--><polygon fill="#FFFFFF" points="53,226,63,216,191,216,191,301,181,311,53,311,53,226" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="181" x2="190" y1="226" y2="217"/><line style="stroke: #000000; stroke-width: 1.5;" x1="53" x2="181" y1="226" y2="226"/><line style="stroke: #000000; stroke-width: 1.5;" x1="181" x2="181" y1="226" y2="311"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="55" x="90.5" y="241.9951">Python</text><!--MD5=[b2d39259b6aeabc16b394deeb0238426]
+entity B--><rect fill="#FEFECE" height="39.2969" style="stroke: #000000; stroke-width: 1.5;" width="143" x="50.5" y="64"/><polygon fill="#FEFECE" points="176.5,69,176.5,83,188.5,83,188.5,75,182.5,69,176.5,69" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="182.5" x2="182.5" y1="69" y2="75"/><line style="stroke: #000000; stroke-width: 1.5;" x1="188.5" x2="182.5" y1="75" y2="75"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="113" x="60.5" y="89.9951">Chrome / Firefox</text><!--MD5=[f9ba5bf973e7832d2ce5ed59077b93f7]
+entity DB--><path d="M75,368 C75,358 122,358 122,358 C122,358 169,358 169,368 L169,393.2969 C169,403.2969 122,403.2969 122,403.2969 C122,403.2969 75,403.2969 75,393.2969 L75,368 " fill="#FEFECE" style="stroke: #000000; stroke-width: 1.5;"/><path d="M75,368 C75,378 122,378 122,378 C122,378 169,378 169,368 " fill="none" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="74" x="85" y="394.9951">فایل SQLite</text><!--MD5=[22029b2902cbfefb11350e8ee6e306b3]
+entity F--><rect fill="#FEFECE" height="39.2969" style="stroke: #000000; stroke-width: 1.5;" width="105" x="69.5" y="256"/><polygon fill="#FEFECE" points="157.5,261,157.5,275,169.5,275,169.5,267,163.5,261,157.5,261" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="163.5" x2="163.5" y1="261" y2="267"/><line style="stroke: #000000; stroke-width: 1.5;" x1="169.5" x2="163.5" y1="267" y2="267"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="75" x="79.5" y="281.9951">برنامهٔ Flask</text><!--MD5=[2da0b8035371ea79faad2bfd2c32f4b5]
+link B to F--><path d="M122,103.06 C122,137.68 122,212.06 122,250.47 " fill="none" id="B-&gt;F" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="122,255.86,126,246.86,122,250.86,118,246.86,122,255.86" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="32" x="123" y="148.0669">HTTP</text><!--MD5=[6f663001ad95eec2839bb2c0ed48478a]
+link F to DB--><path d="M122,295.39 C122,311.39 122,334.53 122,352.48 " fill="none" id="F-&gt;DB" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="122,357.88,126,348.88,122,352.88,118,348.88,122,357.88" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[39c4dd6850d384476de2b21e6a6eb2a0]
+@startuml DP-01
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+node "دستگاه کاربر" {
+ artifact "Chrome / Firefox" as B
+}
+node "رایانهٔ توسعه‌دهنده" {
+ node "Python" {
+  artifact "برنامهٔ Flask" as F
+ }
+ database "فایل SQLite" as DB
+}
+B - -> F : HTTP
+F - -> DB
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 10:22:07 UTC 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

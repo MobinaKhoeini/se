@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="277px" preserveAspectRatio="none" style="width:235px;height:277px;" version="1.1" viewBox="0 0 235 277" width="235px" zoomAndPan="magnify"><defs/><g><rect fill="#FEFECE" height="50" rx="12.5" ry="12.5" style="stroke: #A80036; stroke-width: 1.5;" width="108" x="7.24" y="89"/><line style="stroke: #A80036; stroke-width: 1.5;" x1="7.24" x2="115.24" y1="115.2969" y2="115.2969"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="88" x="17.24" y="106.9951">خارج از سامانه</text><rect fill="#FEFECE" height="50" rx="12.5" ry="12.5" style="stroke: #A80036; stroke-width: 1.5;" width="70" x="26.24" y="216"/><line style="stroke: #A80036; stroke-width: 1.5;" x1="26.24" x2="96.24" y1="242.2969" y2="242.2969"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="50" x="36.24" y="233.9951">واردشده</text><ellipse cx="61.24" cy="18" fill="#000000" rx="10" ry="10" style="stroke: none; stroke-width: 1.0;"/><!--MD5=[2be9d67b0511e516c7966195b8865b1b]
+link *start to O--><path d="M61.24,28.01 C61.24,40.7 61.24,64.41 61.24,83.57 " fill="none" id="*start-&gt;O" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="61.24,88.84,65.24,79.84,61.24,83.84,57.24,79.84,61.24,88.84" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[7e7ffe2dcb4fd89cd90c1b8509cf2b4d]
+link O to I--><path d="M29.77,139.04 C21.12,147.47 12.86,157.69 8.24,169 C1.86,184.61 10.67,199.88 22.83,212.23 " fill="none" id="O-&gt;I" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="26.69,215.96,22.9879,206.8334,23.0908,212.4893,17.4349,212.5922,26.69,215.96" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="59" x="9.24" y="182.0669">ورود موفق</text><!--MD5=[303d382dee25230d09c0bd84bc308b87]
+link I to O--><path d="M67.76,216 C69.97,206.7 72.15,195.93 73.24,186 C74.76,172.18 72.69,156.96 69.87,144.17 " fill="none" id="I-&gt;O" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="68.71,139.22,66.8777,148.8969,69.8552,144.0871,74.665,147.0646,68.71,139.22" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="29" x="74.24" y="182.0669">خروج</text><!--MD5=[d623f3423f40f888ad41967b7cff7d47]
+link O to O--><path d="M115.56,103.88 C134.7,103.72 150.24,107.09 150.24,114 C150.24,120.26 137.48,123.62 120.84,124.07 " fill="none" id="O-&gt;O" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="115.56,124.12,124.594,128.0427,120.5598,124.0771,124.5254,120.043,115.56,124.12" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="67" x="156.24" y="118.5669">ورود ناموفق</text><!--MD5=[02dc358dee631c14869f500b1473a5e4]
+@startuml SM-03
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+state "خارج از سامانه" as O
+state "واردشده" as I
+[*] - -> O
+O - -> I : ورود موفق
+O - -> O : ورود ناموفق
+I - -> O : خروج
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 10:22:07 UTC 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

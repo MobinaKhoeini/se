@@ -1,0 +1,15 @@
+@startuml AD-03
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+start
+:دریافت موجودی کاربر;
+:کنار گذاشتن اقلام منقضی‌شده;
+while (دستور بررسی‌نشده هست؟) is (بله)
+ :مقایسهٔ نام مواد اولیه;
+ :ثبت مواد موجود و ناموجود;
+endwhile (خیر)
+:مرتب‌سازی بر اساس تطابق;
+:نمایش پیشنهادها;
+stop
+@enduml

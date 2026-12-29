@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="645px" preserveAspectRatio="none" style="width:364px;height:645px;" version="1.1" viewBox="0 0 364 645" width="364px" zoomAndPan="magnify"><defs/><g><!--MD5=[ee0fec323975fbe97ba28321ad4c4bf3]
+entity U--><ellipse cx="21" cy="281.5" fill="#FEFECE" rx="8" ry="8" style="stroke: #A80036; stroke-width: 1.5;"/><path d="M21,289.5 L21,316.5 M8,297.5 L34,297.5 M21,316.5 L8,331.5 M21,316.5 L34,331.5 " fill="none" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="30" x="6" y="346.9951">کاربر</text><ellipse cx="256.3417" cy="182.1683" fill="#FEFECE" rx="66.3417" ry="15.6683" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="97" x="207.8417" y="186.8168">مشاهدهٔ موجودی</text><ellipse cx="256.7046" cy="247.0236" fill="#FEFECE" rx="53.2046" ry="14.5236" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="71" x="221.2046" y="251.6721">افزودن ماده</text><ellipse cx="256.3259" cy="311.0236" fill="#FEFECE" rx="55.3259" ry="14.5236" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="74" x="219.3259" y="315.6721">ویرایش ماده</text><ellipse cx="256.4264" cy="460.0236" fill="#FEFECE" rx="45.4264" ry="14.5236" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="60" x="226.4264" y="464.6721">حذف ماده</text><ellipse cx="256.2599" cy="612.852" fill="#FEFECE" rx="97.2599" ry="21.852" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="170" x="171.2599" y="617.5004">نزدیک به انقضا و منقضی‌شده</text><ellipse cx="256.5143" cy="100.2029" fill="#FEFECE" rx="61.5143" ry="14.7029" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="84" x="214.5143" y="104.8513">جستجو و فیلتر</text><ellipse cx="256.2771" cy="28.9554" fill="#FEFECE" rx="92.7771" ry="20.9554" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="160" x="176.2771" y="33.6039">مرتب‌سازی بر اساس انقضا</text><ellipse cx="256.4465" cy="394.1893" fill="#FEFECE" rx="71.4465" ry="16.6893" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="110" x="201.4465" y="398.8377">اعتبارسنجی ورودی</text><ellipse cx="256.3339" cy="541.0668" fill="#FEFECE" rx="63.3339" ry="15.0668" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="89" x="211.8339" y="545.7152">بررسی مالکیت</text><!--MD5=[f678b6e83514fd58f271a196388264d9]
+link U to V--><path d="M36.1,284.79 C43.63,272.82 53.86,259.28 66,250 C106.81,218.78 163.24,201 203.89,191.51 " fill="none" id="U-V" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[1516fef85b3cf51cac44b7c0b75b67eb]
+link U to A--><path d="M36.05,301.05 C44.39,295.56 55.39,289.06 66,285 C112.06,267.36 167.71,257.45 206.74,252.2 " fill="none" id="U-A" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[698ea09057d4cd7cf060d21411d6e2ec]
+link U to M--><path d="M36.25,311 C68.19,311 146.88,311 200.75,311 " fill="none" id="U-M" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[00f4f4b0fabf555a852ee112055be09c]
+link U to X--><path d="M32.27,350.05 C39.03,368.75 49.72,390.06 66,404 C107.17,439.25 169.71,452.32 211.55,457.16 " fill="none" id="U-X" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[7f3139259612e80d4a062df29dd5bbdb]
+link U to W--><path d="M31.35,350.24 C47.28,408.32 85.37,516.47 159,574 C170.25,582.79 183.74,589.87 197.03,595.45 " fill="none" id="U-W" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[5f831b1afd3fb58cbb12fef3582991f4]
+link F to V--><path d="M256.5,114.66 C256.5,127.58 256.5,146.55 256.5,161.06 " fill="none" id="F-&gt;V" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#A80036" points="256.5,166.19,260.5,157.19,256.5,161.19,252.5,157.19,256.5,166.19" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="60" x="215" y="145.0669">«extend»</text><!--MD5=[c13a503bcd06f40eccf8cfbb55d168ed]
+link T to V--><path d="M180.64,41.15 C125.71,53.5 65.49,76.62 92.5,116.5 C114.71,149.28 156.25,165.66 191.96,173.84 " fill="none" id="T-&gt;V" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#A80036" points="197.19,174.99,189.2557,169.155,192.3061,173.919,187.5421,176.9693,197.19,174.99" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="60" x="67.5" y="112.5669">«extend»</text><!--MD5=[e1650921a81fac0037ec207a42ac4e7e]
+link A to C--><path d="M217.91,257.04 C157.07,274.67 49.89,314.16 92,364.5 C114.36,391.22 151.93,399.37 185.53,400.48 " fill="none" id="A-&gt;C" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#A80036" points="190.88,400.6,181.9738,396.3954,185.8813,400.4857,181.7909,404.3933,190.88,400.6" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="61" x="67" y="360.5669">«include»</text><!--MD5=[e7954946adc3aacd24eec3ec03467a7f]
+link M to C--><path d="M256.5,325.55 C256.5,338.4 256.5,357.31 256.5,372 " fill="none" id="M-&gt;C" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#A80036" points="256.5,377.2,260.5,368.2,256.5,372.2,252.5,368.2,256.5,377.2" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="61" x="214.5" y="356.0669">«include»</text><!--MD5=[13107badb3e33c2b377ebde9d4a61b6a]
+link M to K--><path d="M206.15,317.1 C167.72,324.69 117.23,341.66 92,379.5 C50.23,442.13 158.65,499.92 219.11,526.16 " fill="none" id="M-&gt;K" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#A80036" points="223.73,528.15,217.0415,520.9206,219.1365,526.1752,213.8819,528.2702,223.73,528.15" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="61" x="67" y="392.5669">«include»</text><!--MD5=[6670043827ed4c44d691b4e13f343fb6]
+link X to K--><path d="M256.5,474.62 C256.5,487.5 256.5,506.37 256.5,520.71 " fill="none" id="X-&gt;K" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#A80036" points="256.5,525.76,260.5,516.76,256.5,520.76,252.5,516.76,256.5,525.76" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="61" x="214.5" y="504.8169">«include»</text><!--MD5=[78d0afaee4a4ea2d390a7d27607d338a]
+@startuml UC-02
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+left to right direction
+actor "کاربر" as U
+usecase "مشاهدهٔ موجودی" as V
+usecase "افزودن ماده" as A
+usecase "ویرایش ماده" as M
+usecase "حذف ماده" as X
+usecase "نزدیک به انقضا و منقضی‌شده" as W
+usecase "جستجو و فیلتر" as F
+usecase "مرتب‌سازی بر اساس انقضا" as T
+usecase "اعتبارسنجی ورودی" as C
+usecase "بررسی مالکیت" as K
+U - - V
+U - - A
+U - - M
+U - - X
+U - - W
+F .> V : <<extend>>
+T .> V : <<extend>>
+A .> C : <<include>>
+M .> C : <<include>>
+M .> K : <<include>>
+X .> K : <<include>>
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 10:22:07 UTC 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

@@ -1,0 +1,21 @@
+@startuml SM-01
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+state "بدون تاریخ" as N
+state "سالم" as F
+state "نزدیک به انقضا" as W
+state "منقضی‌شده" as E
+state c <<choice>>
+[*] --> c : ثبت
+c --> N : تاریخ خالی
+c --> F : بیش از 3 روز
+c --> W : 0 تا 3 روز
+c --> E : گذشته
+F --> W : گذشت زمان
+W --> E : گذشت زمان
+N --> c : ویرایش تاریخ
+F --> c : ویرایش تاریخ
+W --> c : ویرایش تاریخ
+E --> c : ویرایش تاریخ
+@enduml

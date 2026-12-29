@@ -1,0 +1,19 @@
+@startuml AD-02
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+start
+if (تاریخ انقضا دارد؟) then (خیر)
+ :بدون تاریخ;
+else (بله)
+ :روز باقی‌مانده = انقضا − امروز;
+ if (کمتر از 0؟) then (بله)
+  :منقضی‌شده;
+ elseif (حداکثر 3؟) then (بله)
+  :نزدیک به انقضا;
+ else (خیر)
+  :سالم;
+ endif
+endif
+stop
+@enduml

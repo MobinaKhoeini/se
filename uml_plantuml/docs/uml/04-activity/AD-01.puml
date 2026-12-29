@@ -1,0 +1,21 @@
+@startuml AD-01
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+start
+:دریافت اطلاعات ماده;
+if (نام وارد شده؟) then (بله)
+ if (مقدار عددی و مثبت؟) then (بله)
+  if (تاریخ خالی یا معتبر؟) then (بله)
+   :ذخیره و پیام موفقیت;
+  else (خیر)
+   :نمایش خطا;
+  endif
+ else (خیر)
+  :نمایش خطا;
+ endif
+else (خیر)
+ :نمایش خطا;
+endif
+stop
+@enduml

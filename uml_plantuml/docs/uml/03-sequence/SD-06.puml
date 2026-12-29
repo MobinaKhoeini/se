@@ -1,0 +1,23 @@
+@startuml SD-06
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+actor "کاربر" as U
+participant "مرورگر" as W
+participant ShoppingService as S
+database SQLite as DB
+U -> W : افزودن قلم
+W -> S : add
+S -> DB : ذخیره
+S --> W : پیام موفقیت
+U -> W : حذف یا خریداری‌شده
+W -> S : delete / markPurchased
+S -> DB : بررسی مالکیت
+DB --> S : نتیجه
+alt مالک است
+ S -> DB : اعمال تغییر
+ S --> W : فهرست جدید
+else مالک نیست
+ S --> W : خطای 404
+end
+@enduml

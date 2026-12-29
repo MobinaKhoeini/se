@@ -1,0 +1,11 @@
+@startuml SM-03
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+state "خارج از سامانه" as O
+state "واردشده" as I
+[*] --> O
+O --> I : ورود موفق
+O --> O : ورود ناموفق
+I --> O : خروج
+@enduml

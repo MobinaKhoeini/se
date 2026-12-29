@@ -1,0 +1,26 @@
+@startuml CO-01
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+[رابط کاربری\nHTML / CSS / JS] as UI
+package "برنامهٔ Flask" {
+[مسیرها و نشست] as RT
+[احراز هویت] as A
+[موجودی و انقضا] as I
+[فهرست خرید] as S
+[پیشنهاد غذا] as R
+[دسترسی به داده] as D
+}
+database SQLite as DB
+UI --> RT : HTTP
+RT --> A
+RT --> I
+RT --> S
+RT --> R
+R --> I
+A --> D
+I --> D
+S --> D
+R --> D
+D --> DB
+@enduml

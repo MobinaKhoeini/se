@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="551px" preserveAspectRatio="none" style="width:576px;height:551px;" version="1.1" viewBox="0 0 576 551" width="576px" zoomAndPan="magnify"><defs/><g><rect fill="#FEFECE" height="50" rx="12.5" ry="12.5" style="stroke: #A80036; stroke-width: 1.5;" width="80" x="192.9" y="8"/><line style="stroke: #A80036; stroke-width: 1.5;" x1="192.9" x2="272.9" y1="34.2969" y2="34.2969"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="60" x="202.9" y="25.9951">بدون تاریخ</text><rect fill="#FEFECE" height="50" rx="12.5" ry="12.5" style="stroke: #A80036; stroke-width: 1.5;" width="50" x="105.9" y="236"/><line style="stroke: #A80036; stroke-width: 1.5;" x1="105.9" x2="155.9" y1="262.2969" y2="262.2969"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="29" x="116.4" y="253.9951">سالم</text><rect fill="#FEFECE" height="50" rx="12.5" ry="12.5" style="stroke: #A80036; stroke-width: 1.5;" width="106" x="236.9" y="363"/><line style="stroke: #A80036; stroke-width: 1.5;" x1="236.9" x2="342.9" y1="389.2969" y2="389.2969"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="86" x="246.9" y="380.9951">نزدیک به انقضا</text><rect fill="#FEFECE" height="50" rx="12.5" ry="12.5" style="stroke: #A80036; stroke-width: 1.5;" width="89" x="435.4" y="490"/><line style="stroke: #A80036; stroke-width: 1.5;" x1="435.4" x2="524.4" y1="516.2969" y2="516.2969"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="69" x="445.4" y="507.9951">منقضی‌شده</text><polygon fill="#FEFECE" points="289.9,135,301.9,147,289.9,159,277.9,147,289.9,135" style="stroke: #A80036; stroke-width: 1.5;"/><ellipse cx="388.9" cy="33" fill="#000000" rx="10" ry="10" style="stroke: none; stroke-width: 1.0;"/><!--MD5=[62d71e31b285ebc461b02611df073a60]
+link *start to c--><path d="M383.8,41.86 C374.86,55.39 355.44,83.68 335.9,105 C324.61,117.31 309.99,129.85 300.29,137.76 " fill="none" id="*start-&gt;c" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="296.21,141.06,305.7231,138.5102,300.0976,137.9157,300.6921,132.2901,296.21,141.06" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="21" x="350.9" y="101.0669">ثبت</text><!--MD5=[5f4b072d3d46b221b1d580209d370662]
+link c to N--><path d="M286.04,138.42 C278.26,123.14 260.35,87.94 247.47,62.63 " fill="none" id="c-&gt;N" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="245.12,58.03,245.6426,67.865,247.3903,62.4849,252.7704,64.2326,245.12,58.03" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="57" x="269.9" y="101.0669">تاریخ خالی</text><!--MD5=[60feca74c1c8981888c13bca3be23e53]
+link N to c--><path d="M197.22,58.02 C181.51,71.63 168.84,89.08 179.9,105 C201.3,135.81 248.79,143.51 273.8,145.41 " fill="none" id="N-&gt;c" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="279.06,145.74,270.3295,141.1817,274.0699,145.4254,269.8262,149.1659,279.06,145.74" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="72" x="180.9" y="101.0669">ویرایش تاریخ</text><!--MD5=[ef345efb7fb8329b0c0366d68b13ca70]
+link c to F--><path d="M278.4,147.82 C230.57,147.32 48.15,148.15 12.9,189 C-15.75,222.2 57.24,244.28 100.92,254.12 " fill="none" id="c-&gt;F" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="105.83,255.21,97.912,249.3529,100.9491,254.1253,96.1766,257.1624,105.83,255.21" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="73" x="13.9" y="202.0669">بیش از 3 روز</text><!--MD5=[b234e64cc4bc6229d416c864ea256586]
+link F to c--><path d="M122.58,235.88 C119.04,220.89 117.74,202.05 127.9,189 C146.07,165.65 238.12,153.48 274.79,149.5 " fill="none" id="F-&gt;c" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="279.79,148.97,270.4175,145.944,274.818,149.4986,271.2633,153.8991,279.79,148.97" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="72" x="128.9" y="202.0669">ویرایش تاریخ</text><!--MD5=[b79843b4b249118464662d5056ffddb8]
+link c to W--><path d="M285.67,155.46 C277.56,170.24 260.07,204.58 253.9,236 C245.48,278.8 262.09,327.83 275.45,358.11 " fill="none" id="c-&gt;W" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="277.56,362.81,277.5029,352.9613,275.5028,358.2528,270.2113,356.2528,277.56,362.81" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="54" x="254.9" y="265.5669">0 تا 3 روز</text><!--MD5=[3e98b2d3870172ee737dccf56c3351c2]
+link W to c--><path d="M298.07,362.99 C307.19,333.25 319.92,280.99 313.9,236 C310.24,208.69 300.47,177.85 294.58,160.9 " fill="none" id="W-&gt;c" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="292.89,156.1,292.1274,165.9193,294.5608,160.8126,299.6675,163.246,292.89,156.1" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="72" x="315.9" y="265.5669">ویرایش تاریخ</text><!--MD5=[a5f7c0db400f23a924e21e9aae545153]
+link c to E--><path d="M297.13,151.88 C316.39,162.59 369.35,194.53 396.9,236 C450.08,316.07 470.1,431.26 476.84,484.7 " fill="none" id="c-&gt;E" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="477.45,489.68,480.3161,480.2574,476.8368,484.7177,472.3765,481.2385,477.45,489.68" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="35" x="442.9" y="329.0669">گذشته</text><!--MD5=[7dc1ddec89959aa2f76e6af75ef7ddf2]
+link E to c--><path d="M489.75,489.96 C493.03,480.75 496.27,470.05 497.9,460 C508.18,396.64 507.51,376.79 486.9,316 C463.91,248.22 447.54,228.55 387.9,189 C360.24,170.66 323.05,157.85 303.39,151.85 " fill="none" id="E-&gt;c" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="298.56,150.41,306.0451,156.8111,303.3523,151.8363,308.3271,149.1435,298.56,150.41" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="72" x="492.9" y="329.0669">ویرایش تاریخ</text><!--MD5=[2b03c44e1a1dff187cb4fc12dc066177]
+link F to W--><path d="M124.28,286.19 C121.72,301.03 121.35,319.67 130.9,333 C153.63,364.73 196.09,378.04 231.42,383.52 " fill="none" id="F-&gt;W" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="236.57,384.28,228.2495,379.0103,231.6234,383.5509,227.0829,386.9248,236.57,384.28" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="68" x="131.9" y="329.0669">گذشت زمان</text><!--MD5=[fe608f199843143e85172caf5bef7097]
+link W to E--><path d="M319.63,413.08 C337.76,427.36 361.65,445.44 383.9,460 C398.69,469.68 415.31,479.41 430.52,487.89 " fill="none" id="W-&gt;E" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="435.19,490.48,429.2652,482.6126,430.8192,488.0518,425.38,489.6058,435.19,490.48" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="68" x="384.9" y="456.0669">گذشت زمان</text><!--MD5=[2286dbeab5ce67987361d524c3080d7b]
+@startuml SM-01
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+state "بدون تاریخ" as N
+state "سالم" as F
+state "نزدیک به انقضا" as W
+state "منقضی‌شده" as E
+state c <<choice>>
+[*] - -> c : ثبت
+c - -> N : تاریخ خالی
+c - -> F : بیش از 3 روز
+c - -> W : 0 تا 3 روز
+c - -> E : گذشته
+F - -> W : گذشت زمان
+W - -> E : گذشت زمان
+N - -> c : ویرایش تاریخ
+F - -> c : ویرایش تاریخ
+W - -> c : ویرایش تاریخ
+E - -> c : ویرایش تاریخ
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 10:22:07 UTC 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

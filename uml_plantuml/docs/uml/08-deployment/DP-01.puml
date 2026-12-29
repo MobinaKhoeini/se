@@ -1,0 +1,16 @@
+@startuml DP-01
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+node "دستگاه کاربر" {
+ artifact "Chrome / Firefox" as B
+}
+node "رایانهٔ توسعه‌دهنده" {
+ node "Python" {
+  artifact "برنامهٔ Flask" as F
+ }
+ database "فایل SQLite" as DB
+}
+B --> F : HTTP
+F --> DB
+@enduml

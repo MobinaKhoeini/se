@@ -1,0 +1,53 @@
+@startuml CD-01
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+left to right direction
+class User {
++id: int
++name: string
++username: string
+-passwordHash: string
++checkPassword(password): bool
+}
+class InventoryItem {
++id: int
++userId: int
++name: string
++category: string
++quantity: float
++unit: string
++expiryDate: date [0..1]
++daysLeft(today): int
++status(today): ExpiryStatus
+}
+class ShoppingItem {
++id: int
++userId: int
++name: string
++quantity: float
++purchased: bool
++markPurchased()
+}
+class Recipe {
++id: int
++name: string
++description: string
+}
+class RecipeIngredient {
++id: int
++recipeId: int
++ingredientName: string
+}
+enum ExpiryStatus {
+NO_DATE
+FRESH
+NEAR_EXPIRY
+EXPIRED
+}
+User "1" *-- "0..*" InventoryItem : owns
+User "1" *-- "0..*" ShoppingItem : owns
+Recipe "1" *-- "1..*" RecipeIngredient : requires
+InventoryItem ..> ExpiryStatus
+RecipeIngredient ..> InventoryItem : matches by name
+@enduml

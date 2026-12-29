@@ -1,0 +1,26 @@
+@startuml UC-01
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+left to right direction
+actor "مهمان" as G
+actor "کاربر" as U
+rectangle "سامانه مدیریت مواد غذایی" {
+usecase "ثبت‌نام" as R
+usecase "ورود" as L
+usecase "خروج" as O
+usecase "صفحهٔ اصلی" as D
+usecase "مدیریت موجودی" as I
+usecase "پیگیری انقضا" as E
+usecase "فهرست خرید" as H
+usecase "پیشنهاد غذا" as P
+}
+G -- R
+G -- L
+U -- O
+U -- D
+U -- I
+U -- E
+U -- H
+U -- P
+@enduml

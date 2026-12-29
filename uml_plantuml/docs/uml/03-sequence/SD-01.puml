@@ -1,0 +1,20 @@
+@startuml SD-01
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+actor "مهمان" as U
+participant "مرورگر" as W
+participant AuthService as A
+database SQLite as DB
+U -> W : نام، نام کاربری، رمز
+W -> A : register
+A -> DB : جستجوی نام کاربری
+DB --> A : نتیجه
+alt ورودی نامعتبر یا نام تکراری
+ A --> W : پیام خطا
+else معتبر
+ A -> A : هش کردن رمز
+ A -> DB : ذخیرهٔ کاربر
+ A --> W : پیام موفقیت
+end
+@enduml

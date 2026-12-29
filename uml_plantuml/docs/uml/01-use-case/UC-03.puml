@@ -1,0 +1,19 @@
+@startuml UC-03
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+left to right direction
+actor "کاربر" as U
+usecase "مشاهدهٔ فهرست خرید" as V
+usecase "افزودن قلم" as A
+usecase "حذف قلم" as X
+usecase "علامت خریداری‌شده" as B
+usecase "مشاهدهٔ پیشنهاد غذا" as P
+usecase "مقایسهٔ مواد با موجودی" as C
+U -- V
+U -- A
+U -- X
+U -- B
+U -- P
+P .> C : <<include>>
+@enduml

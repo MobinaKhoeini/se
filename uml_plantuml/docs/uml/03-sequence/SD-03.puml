@@ -1,0 +1,18 @@
+@startuml SD-03
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+actor "کاربر" as U
+participant "مرورگر" as W
+participant InventoryService as I
+database SQLite as DB
+U -> W : تکمیل فرم
+W -> I : add
+I -> I : اعتبارسنجی
+alt معتبر
+ I -> DB : ذخیرهٔ ماده
+ I --> W : پیام موفقیت
+else نامعتبر
+ I --> W : پیام خطا
+end
+@enduml

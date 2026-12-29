@@ -1,0 +1,27 @@
+@startuml SD-04
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+actor "کاربر" as U
+participant "مرورگر" as W
+participant InventoryService as I
+database SQLite as DB
+U -> W : ویرایش یا حذف
+W -> I : update / delete
+I -> DB : جستجو با itemId و userId
+DB --> I : نتیجه
+alt ماده متعلق به کاربر نیست
+ I --> W : خطای 404
+else ویرایش
+ I -> I : اعتبارسنجی
+ alt داده معتبر
+  I -> DB : به‌روزرسانی
+  I --> W : پیام موفقیت
+ else داده نامعتبر
+  I --> W : پیام خطا
+ end
+else حذف
+ I -> DB : حذف
+ I --> W : پیام موفقیت
+end
+@enduml

@@ -1,0 +1,11 @@
+@startuml SM-02
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+state "در انتظار خرید" as P
+state "خریداری‌شده" as B
+[*] --> P : افزودن
+P --> B : علامت‌گذاری
+P --> [*] : حذف
+B --> [*] : حذف
+@enduml

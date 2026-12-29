@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="641px" preserveAspectRatio="none" style="width:301px;height:641px;" version="1.1" viewBox="0 0 301 641" width="301px" zoomAndPan="magnify"><defs/><g><!--MD5=[65f6643cc01018107a92a975d99161f4]
+cluster برنامهٔ Flask--><polygon fill="#FFFFFF" points="22,124,114,124,121,146.2969,279,146.2969,279,537,22,537,22,124" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="22" x2="121" y1="146.2969" y2="146.2969"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="86" x="26" y="138.9951">برنامهٔ Flask</text><!--MD5=[21c4f067ea39b24444517ddbeba0b8e4]
+entity RT--><rect fill="#FEFECE" height="36.2969" style="stroke: #A80036; stroke-width: 1.5;" width="120" x="67" y="159"/><rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="62" y="164"/><rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="62" y="185.2969"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="100" x="77" y="181.9951">مسیرها و نشست</text><!--MD5=[770389ab9df153645bc6ef28055eb2b5]
+entity A--><rect fill="#FEFECE" height="36.2969" style="stroke: #A80036; stroke-width: 1.5;" width="88" x="38" y="322"/><rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="33" y="327"/><rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="33" y="348.2969"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="68" x="48" y="344.9951">احراز هویت</text><!--MD5=[225a11a356cb2db3802a7b30c3a51941]
+entity I--><rect fill="#FEFECE" height="36.2969" style="stroke: #A80036; stroke-width: 1.5;" width="114" x="112" y="388"/><rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="107" y="393"/><rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="107" y="414.2969"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="94" x="122" y="410.9951">موجودی و انقضا</text><!--MD5=[8ad42e69c823d91e931492f14bc2a1bb]
+entity S--><rect fill="#FEFECE" height="36.2969" style="stroke: #A80036; stroke-width: 1.5;" width="99" x="131.5" y="322"/><rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="126.5" y="327"/><rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="126.5" y="348.2969"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="79" x="141.5" y="344.9951">فهرست خرید</text><!--MD5=[ca4fca654d8994778fee589c6b3ae58e]
+entity R--><rect fill="#FEFECE" height="36.2969" style="stroke: #A80036; stroke-width: 1.5;" width="82" x="181" y="256"/><rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="176" y="261"/><rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="176" y="282.2969"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="62" x="191" y="278.9951">پیشنهاد غذا</text><!--MD5=[118f42602524ad482f02b27ef22fc383]
+entity D--><rect fill="#FEFECE" height="36.2969" style="stroke: #A80036; stroke-width: 1.5;" width="117" x="74.5" y="485"/><rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="69.5" y="490"/><rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="69.5" y="511.2969"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="97" x="84.5" y="507.9951">دسترسی به داده</text><!--MD5=[c42ed81cef7fdd2e33758127945b9a5b]
+entity UI--><rect fill="#FEFECE" height="52.5938" style="stroke: #A80036; stroke-width: 1.5;" width="124" x="65" y="8"/><rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="60" y="13"/><rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="60" y="50.5938"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="73" x="75" y="30.9951">رابط کاربری</text><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="104" x="75" y="47.292">HTML / CSS / JS</text><!--MD5=[f9ba5bf973e7832d2ce5ed59077b93f7]
+entity DB--><path d="M101,594 C101,584 133,584 133,584 C133,584 165,584 165,594 L165,619.2969 C165,629.2969 133,629.2969 133,629.2969 C133,629.2969 101,629.2969 101,619.2969 L101,594 " fill="#FEFECE" style="stroke: #000000; stroke-width: 1.5;"/><path d="M101,594 C101,604 133,604 133,604 C133,604 165,604 165,594 " fill="none" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="44" x="111" y="620.9951">SQLite</text><!--MD5=[6e41f957875a84a5360a19ee0ffb9764]
+link UI to RT--><path d="M127,61.27 C127,87.75 127,128.55 127,153.69 " fill="none" id="UI-&gt;RT" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="127,158.8,131,149.8,127,153.8,123,149.8,127,158.8" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="32" x="128" y="104.0669">HTTP</text><!--MD5=[ca2d991e1d05421a1767a7c5ae9a741e]
+link RT to A--><path d="M114.65,195.05 C109.01,203.63 102.77,214.44 99,225 C88.06,255.66 84.16,293.4 82.77,316.83 " fill="none" id="RT-&gt;A" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="82.5,321.89,86.9833,313.1208,82.7718,316.8974,78.9952,312.6859,82.5,321.89" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[6dc23e4e8101860adb25ffff50a593cb]
+link RT to I--><path d="M128.25,195.23 C130.89,219.64 139.03,264.36 164,292 C186.14,316.51 213.96,294.33 232,322 C240.74,335.4 239.17,343.7 232,358 C226.54,368.89 217.23,377.89 207.42,385.01 " fill="none" id="RT-&gt;I" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="203.19,387.95,212.8609,386.0861,207.2922,385.0913,208.287,379.5226,203.19,387.95" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[5ccc830a0966efbc3629495a2724be4d]
+link RT to S--><path d="M124.9,195.1 C122.82,218.19 121.71,260.11 136,292 C140.37,301.75 147.64,310.7 155.09,318.12 " fill="none" id="RT-&gt;S" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="158.74,321.64,155.0011,312.5284,155.1268,318.1839,149.4713,318.3096,158.74,321.64" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[a125c459132bd2f98fa4bacad9b2a91a]
+link RT to R--><path d="M144.42,195.42 C160.36,211.36 183.97,234.97 200.95,251.95 " fill="none" id="RT-&gt;R" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="204.69,255.69,201.1545,246.4976,201.1545,252.1545,195.4976,252.1545,204.69,255.69" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[83adafe1ae2ae77c503107d5ea617079]
+link R to I--><path d="M231.89,292.17 C240.54,309.66 250.14,337.1 239,358 C233.04,369.18 223.12,378.17 212.59,385.17 " fill="none" id="R-&gt;I" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="208.37,387.86,218.1117,386.4113,212.5907,385.1793,213.8226,379.6582,208.37,387.86" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[0cc414c05168401e44af7a1c991d2042]
+link A to D--><path d="M78.77,358.19 C75.28,381.76 72.35,424.64 90,455 C95.44,464.37 103.02,473.45 110.3,481.09 " fill="none" id="A-&gt;D" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="113.83,484.72,110.4248,475.4785,110.3448,481.1348,104.6885,481.0548,113.83,484.72" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[3047380c35ec96e0204e6066cdee553b]
+link I to D--><path d="M162.4,424.42 C156.51,439.96 147.86,462.78 141.47,479.66 " fill="none" id="I-&gt;D" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="139.56,484.69,146.4912,477.693,141.3328,480.0148,139.011,474.8565,139.56,484.69" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[346e394325025a8181c9c2e04326fff3]
+link S to D--><path d="M131.42,356.54 C116.79,363.7 102.44,373.85 94,388 C76.25,417.77 97.81,456.76 115.24,480.56 " fill="none" id="S-&gt;D" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="118.43,484.82,116.23,475.22,115.43,480.82,109.83,480.02,118.43,484.82" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[69d282f54d5f2044f021f59081d17b6b]
+link R to D--><path d="M235.34,292.26 C241.05,300.73 247.08,311.38 250,322 C255.57,342.24 244.81,422.6 244,424 C228.9,450.1 201.14,469.61 177.16,482.58 " fill="none" id="R-&gt;D" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="172.73,484.93,182.5549,484.2439,177.1465,482.586,178.8045,477.1775,172.73,484.93" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[cf2f00608d08a681d069d42736e9558c]
+link D to DB--><path d="M133,521.22 C133,536.9 133,560.32 133,578.5 " fill="none" id="D-&gt;DB" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="133,583.95,137,574.95,133,578.95,129,574.95,133,583.95" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[b02a770ffe1a72397ecad19653083a31]
+@startuml CO-01
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+[رابط کاربری\nHTML / CSS / JS] as UI
+package "برنامهٔ Flask" {
+[مسیرها و نشست] as RT
+[احراز هویت] as A
+[موجودی و انقضا] as I
+[فهرست خرید] as S
+[پیشنهاد غذا] as R
+[دسترسی به داده] as D
+}
+database SQLite as DB
+UI - -> RT : HTTP
+RT - -> A
+RT - -> I
+RT - -> S
+RT - -> R
+R - -> I
+A - -> D
+I - -> D
+S - -> D
+R - -> D
+D - -> DB
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 10:22:07 UTC 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

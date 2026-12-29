@@ -1,0 +1,27 @@
+@startuml UC-02
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+left to right direction
+actor "کاربر" as U
+usecase "مشاهدهٔ موجودی" as V
+usecase "افزودن ماده" as A
+usecase "ویرایش ماده" as M
+usecase "حذف ماده" as X
+usecase "نزدیک به انقضا و منقضی‌شده" as W
+usecase "جستجو و فیلتر" as F
+usecase "مرتب‌سازی بر اساس انقضا" as T
+usecase "اعتبارسنجی ورودی" as C
+usecase "بررسی مالکیت" as K
+U -- V
+U -- A
+U -- M
+U -- X
+U -- W
+F .> V : <<extend>>
+T .> V : <<extend>>
+A .> C : <<include>>
+M .> C : <<include>>
+M .> K : <<include>>
+X .> K : <<include>>
+@enduml

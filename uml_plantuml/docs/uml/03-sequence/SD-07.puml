@@ -1,0 +1,18 @@
+@startuml SD-07
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam backgroundColor white
+actor "کاربر" as U
+participant "مرورگر" as W
+participant RecipeService as R
+participant InventoryService as I
+database SQLite as DB
+U -> W : باز کردن پیشنهاد غذا
+W -> R : suggest
+R -> I : list
+I --> R : موجودی کاربر
+R -> DB : دریافت دستورها
+DB --> R : دستورها
+R -> R : مقایسه و مرتب‌سازی
+R --> W : فهرست پیشنهادها
+@enduml
